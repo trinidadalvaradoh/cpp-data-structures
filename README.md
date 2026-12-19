@@ -3,44 +3,60 @@
 
 # C++ Data Structures
 
-**Academic Projects · Computer Science**
+**Academic Projects · Computer Science · USACH**
 
-A collection of C++ projects developed as part of my university coursework, focused on data structures, object-oriented programming and memory management.
+A collection of academic projects developed in C++, exploring fundamental data structures, object-oriented programming and dynamic memory management.
 
 </div>
 
----
+<img src="./assets/blue-divider.svg" width="100%" alt="Blue divider"/>
 
-## 📂 Projects
+## 01 / Projects
 
-### 01. Array of Queues
+### Array of Queues
 
 Implementation of an array of queues using linked lists and dynamic memory allocation.
 
-**Topics:** Queues (FIFO), Linked Lists, Pointers, Dynamic Arrays.
+**Key concepts:** Queues (FIFO) · Linked Lists · Pointers · Dynamic Arrays
 
-[View Project](./01-array-of-queues/)
+[Explore project →](./01-array-of-queues/)
 
-### 02. Stack of Sports Balls
+<img src="./assets/blue-divider.svg" width="100%" alt="Blue divider"/>
 
-Implementation of an array of stacks to manage sports balls using object-oriented programming.
+### Stack of Sports Balls
 
-**Topics:** Stacks (LIFO), Classes, Encapsulation, Linked Lists, Pointers.
+Implementation of an array of stacks using linked lists and object-oriented programming to manage sports balls.
 
-[View Project](./02-stack-of-sports-balls/)
+**Key concepts:** Stacks (LIFO) · Classes · Encapsulation · Linked Lists · Pointers
 
----
+[Explore project →](./02-stack-of-sports-balls/)
 
-## 🛠️ Technologies & Concepts
+<img src="./assets/blue-divider.svg" width="100%" alt="Blue divider"/>
 
-- **Language:** C++
-- **Programming:** Object-Oriented Programming
-- **Data Structures:** Stacks, Queues and Linked Lists
-- **Memory Management:** Pointers and Dynamic Memory Allocation
+## 02 / Technologies & Concepts
 
----
+**Programming Language**
 
-## 👩🏻‍💻 About
+C++
 
-Computer Science student at Universidad de Santiago de Chile (USACH), interested in programming, data structures and software development.
+**Core Concepts**
 
+- Object-Oriented Programming
+- Data Structures
+- Dynamic Memory Allocation
+- Pointers and Linked Lists
+- Classes, Objects and Encapsulation
+
+<img src="./assets/blue-divider.svg" width="100%" alt="Blue divider"/>
+
+## 03 / About
+
+Computer Science student at Universidad de Santiago de Chile (USACH), interested in programming, software development, Artificial Intelligence and Data Science.
+
+<img src="./assets/blue-divider.svg" width="100%" alt="Blue divider"/>
+
+<div align="center">
+
+<sub>Learning, building and growing through code.</sub>
+
+</div>
